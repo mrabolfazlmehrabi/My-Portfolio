@@ -1,0 +1,32 @@
+@font-face {
+    font-family: Yekan;
+    src: url(../fonts/Yekan.ttf);
+}
+body{
+    background-color: #010736;
+    margin: 0px;
+}
+
+*{
+    font-family: Yekan;
+}
+
+header{
+    background-color: #FCF1D0;
+    padding: 10px 10px;
+}
+
+nav{
+    background-color: #22396F;
+    padding: 0px 10px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+}
+
+#sefaresh{
+    margin-right:60% ;
+}
